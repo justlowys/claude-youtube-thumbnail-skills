@@ -1,0 +1,8 @@
+{
+  "name": "justscale-thumbnails",
+  "description": "YouTube thumbnail skills for Claude Code, from JustScale.",
+  "owner": {"name": "JustScale", "url": "https://justscale.io"},
+  "plugins": [
+    {"name": "youtube-thumbnails", "source": "./", "description": "Make YouTube thumbnails from a menu of named, proven styles."}
+  ]
+}

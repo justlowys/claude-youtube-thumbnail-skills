@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* FACE-OFF: two people at the edges facing in, the stake picture between them, the headline on a band at the bottom. */
+.bar{position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(0deg,rgba(6,6,8,.95) 30%,rgba(6,6,8,0))}
+.k{position:absolute;left:0;right:0;bottom:118px;text-align:center;font:800 40px/1 "Inter Tight",sans-serif;color:#fff;letter-spacing:-.5px}
+.t{position:absolute;left:0;right:0;bottom:34px;text-align:center;font:400 118px/1 "Anton",sans-serif;color:#fff;text-transform:uppercase;letter-spacing:1px}
+.t span{color:#ff6a3d}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg" style="object-position:50% 40%"><div class="bar"></div>
+<div class="t">Said No. Built <span>$40M.</span></div></div></body></html>

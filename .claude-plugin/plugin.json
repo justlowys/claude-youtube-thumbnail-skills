@@ -1,0 +1,9 @@
+{
+  "name": "youtube-thumbnails",
+  "version": "1.0.0",
+  "description": "Make YouTube thumbnails with Claude Code from a menu of named, proven styles. Each style has a sample, when to use it and a build recipe. Builds from real video frames, renders at 1280x720 and checks at feed size.",
+  "author": {"name": "JustScale", "url": "https://justscale.io"},
+  "repository": "https://github.com/justlowys/claude-youtube-thumbnail-skills",
+  "license": "MIT",
+  "keywords": ["youtube", "thumbnails", "packaging", "design"]
+}

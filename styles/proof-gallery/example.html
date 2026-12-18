@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* PROOF GALLERY: three result cards in a row, each with its number, next to the face. Many wins at once say "this is a method, not luck". */
+.cards{position:absolute;left:470px;top:150px;display:flex;gap:22px}
+.c{width:236px;height:330px;border-radius:18px;background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.22);transform:rotate(var(--r));overflow:hidden;font-family:"Inter Tight",sans-serif}
+.c i{display:block;height:220px;background:var(--g)}
+.c b{display:block;font:900 58px/1 "Inter Tight";color:#111;padding:20px 18px 0;letter-spacing:-2px}
+.c span{display:block;font:600 18px/1 "Inter Tight";color:#666;padding:6px 18px}
+.t{position:absolute;left:470px;top:36px;font:900 86px/1 "Inter Tight",sans-serif;color:#111;letter-spacing:-3px;text-transform:uppercase}
+.t em{font-style:normal;color:#e63b2e}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg" style="object-position:20% 40%">
+<div class="t">Same <em>3</em> Steps</div>
+<div class="cards"><div class="c" style="--r:-4deg;--g:linear-gradient(135deg,#ffb38a,#e65c3a)"><i></i><b>27M</b><span>views</span></div><div class="c" style="--r:2deg;--g:linear-gradient(135deg,#8fd3ff,#3a6fe6)"><i></i><b>38M</b><span>views</span></div><div class="c" style="--r:-1deg;--g:linear-gradient(135deg,#a8e6b4,#2f9e5b)"><i></i><b>14M</b><span>views</span></div></div></div></body></html>

@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* STUDIO CLAIM: plain dark studio, face on one side, a short opinion stacked large on the other. One word in the accent colour. */
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.92) 0%,rgba(10,10,12,.55) 45%,rgba(10,10,12,0) 62%)}
+.t{position:absolute;left:70px;top:120px;font:900 132px/0.9 "Inter Tight",sans-serif;letter-spacing:-4px;color:#f4f2ee;text-transform:uppercase}
+.t em{font-style:normal;color:#ff5a36;display:block}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg" style="object-position:70% 30%"><div class="shade"></div>
+<div class="t">Stop<br>Hiring<em>Friends.</em></div></div></body></html>

@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* HANDHELD SIGN: the person holds a real board with the number or plan written by hand. It feels made, not designed, so it reads as honest. Write on a real board when you can; this sample draws the handwriting on. */
+.w{position:absolute;left:478px;top:356px;width:330px;height:220px;display:grid;place-items:center;transform:rotate(-1.5deg);font:700 74px/0.95 "Caveat",cursive;color:#1b1b1b;text-align:center}
+.w small{display:block;font-size:44px;color:#c62828}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg"><div class="w"><div><small>days to first sale</small>365 &rarr; 7</div></div></div></body></html>

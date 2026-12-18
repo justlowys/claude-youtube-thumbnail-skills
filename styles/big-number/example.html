@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* BIG NUMBER: the result is the subject. A huge numeral across the top, a small honest label under it, the person below and smaller. */
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,250,240,.0) 0%,rgba(0,0,0,0) 100%)}
+.n{position:absolute;left:48px;top:40px;font:400 210px/0.95 "Anton",sans-serif;color:#141414;letter-spacing:-2px;text-shadow:0 6px 0 rgba(255,255,255,.65)}
+.n span{color:#1f8a4c}
+.l{position:absolute;left:58px;top:262px;font:800 40px/1 "Inter Tight",sans-serif;color:#fff;background:#141414;padding:12px 18px 14px;letter-spacing:-.5px}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg" style="object-position:60% 50%">
+<div class="n"><span>$</span>11,480</div><div class="l">FROM ONE SPREADSHEET</div></div></body></html>

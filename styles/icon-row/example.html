@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* ICON ROW: for list videos. A short verdict on top, then one matching icon per item in a row, so the viewer counts the items before reading. */
+.t{position:absolute;left:520px;top:70px;font:900 108px/0.92 "Inter Tight",sans-serif;color:#fff;letter-spacing:-4px;text-transform:uppercase}
+.t em{display:inline-block;font-style:normal;background:#fff;color:#c2410c;padding:4px 16px 10px;margin-top:10px}
+.row{position:absolute;left:520px;top:418px;display:flex;gap:22px}
+.row div{width:150px;height:150px;border-radius:30px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);display:grid;place-items:center;backdrop-filter:blur(4px)}
+.row svg{width:78px;height:78px;stroke:#fff;fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.row div:nth-child(n+2){opacity:.92}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg" style="object-position:10% 40%">
+<div class="t">Boring<br><em>But Easy</em></div>
+<div class="row">
+<div><svg viewBox="0 0 64 64"><rect x="10" y="16" width="44" height="32" rx="4"/><path d="M10 26h44"/></svg></div>
+<div><svg viewBox="0 0 64 64"><path d="M12 48l14-16 10 10 16-22"/><path d="M42 20h10v10"/></svg></div>
+<div><svg viewBox="0 0 64 64"><circle cx="32" cy="24" r="10"/><path d="M14 54c2-10 9-16 18-16s16 6 18 16"/></svg></div>
+<div><svg viewBox="0 0 64 64"><path d="M32 8v48M20 20h18a8 8 0 010 16H26a8 8 0 000 16h18"/></svg></div>
+</div></div></body></html>

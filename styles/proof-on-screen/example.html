@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* PROOF ON SCREEN: the person points at a real screen that shows the result. The screen is a real screenshot, placed into the frame. Two to three words above. */
+.screen{position:absolute;left:777px;top:236px;width:436px;height:264px;transform:perspective(1200px) rotateY(-9deg) skewY(-1.2deg);transform-origin:left center;background:#0f1115;border-radius:6px;padding:22px 26px;font-family:"Inter Tight",sans-serif;color:#e8eaed;box-shadow:0 0 60px rgba(60,200,140,.25)}
+.screen .h{font:600 15px/1 "Inter Tight";color:#9aa0a6;letter-spacing:.3px}
+.screen .v{font:800 62px/1.1 "Inter Tight";margin:10px 0 2px;letter-spacing:-1.5px}
+.screen .d{font:700 17px/1 "Inter Tight";color:#3ddc84}
+.screen svg{position:absolute;left:24px;right:24px;bottom:22px;width:388px;height:96px}
+.t{position:absolute;left:640px;top:52px;font:900 92px/0.95 "Inter Tight",sans-serif;color:#fff;letter-spacing:-3px;text-transform:uppercase;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.t span{color:#3ddc84}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg" style="object-position:50% 50%">
+<div class="screen"><div class="h">Revenue, last 30 days</div><div class="v">$27,323</div><div class="d">+412% vs last month</div>
+<svg viewBox="0 0 388 96"><path d="M0 88 L40 84 L80 86 L120 76 L160 78 L200 62 L240 66 L280 44 L320 36 L355 18 L388 6" fill="none" stroke="#3ddc84" stroke-width="4"/><path d="M0 88 L40 84 L80 86 L120 76 L160 78 L200 62 L240 66 L280 44 L320 36 L355 18 L388 6 L388 96 L0 96Z" fill="rgba(61,220,132,.15)"/></svg></div>
+<div class="t">Day <span>30</span></div></div></body></html>

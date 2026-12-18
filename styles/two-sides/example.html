@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Sample from the thumbnail kit. Put your picture next to this file as plate.jpg (1280x720 or bigger, 16:9), change the words, then: python $KIT/scripts/render.py this.html -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,600;0,800;0,900;1,800&family=Playfair+Display:ital,wght@1,800;1,900&family=Caveat:wght@700&display=block" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#111}
+.stage{position:relative;width:1280px;height:720px;overflow:hidden}.plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* TWO SIDES: the same frame, before and after (or wrong and right), split down the middle. One short label on each side. */
+.lab{position:absolute;top:40px;font:800 46px/1 "Inter Tight",sans-serif;padding:10px 20px 13px;letter-spacing:-.5px;text-transform:uppercase}
+.a{left:40px;background:#e8e8e8;color:#333}.b{right:40px;background:#111;color:#fff}
+.mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:120px;height:120px;border-radius:50%;background:#fff;display:grid;place-items:center;font:900 46px/1 "Inter Tight";color:#111;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.t{position:absolute;left:0;right:0;bottom:36px;text-align:center;font:400 96px/1 "Anton",sans-serif;color:#fff;text-transform:uppercase;text-shadow:0 4px 24px rgba(0,0,0,.7)}
+</style></head><body><div class="stage"><img class="plate" src="plate.jpg">
+<div class="lab a">Monday</div><div class="lab b">Friday</div><div class="mid">&rarr;</div><div class="t">One Habit</div></div></body></html>
