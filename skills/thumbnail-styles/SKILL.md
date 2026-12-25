@@ -10,7 +10,7 @@ description: The menu of named YouTube thumbnail styles, each with a sample, wha
 1. Read `$KIT/styles/STYLES.md`. It lists every style with what it is made for and when to use it.
 2. Pick by two things: the video type (talking head, podcast or interview, tutorial, case study or result, list) and the one idea the thumbnail must show (an opinion, a number, a method, a contrast, an object, a guest).
 3. Open `$KIT/styles/<id>/STYLE.md` for the full recipe and `sample.jpg` to see it. Show the user the sample before you build.
-4. Start the build from `$KIT/styles/<id>/example.html`. Keep the layout and the method. Change colours and fonts to the user's brand. Swap the sample picture for the user's own frames.
+4. Start the build from `$KIT/styles/<id>/example.html`. Keep the layout and the method. Change colours and fonts to the user's brand. Swap the sample picture for the user's own frames. To render and check it: `python3 "$KIT/scripts/render.py" "thumb.html" "thumb.png"` (`python` on Windows), then the `check-thumbnail` skill.
 
 Each style is a method, not a look. "It's the style, not the colours": two thumbnails in the same style can use different colours, fonts and people.
 

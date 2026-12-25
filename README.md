@@ -24,6 +24,7 @@ Then open Claude Code in a folder with your video. Say: "Make thumbnail options 
 | Check a thumbnail before it goes live | `check-thumbnail` |
 
 - `styles/STYLES.md` lists every style. `styles/<id>/` holds its `STYLE.md` recipe, `sample.jpg` and `example.html`.
+- `scripts/kit.py` does the repeat work: frames from your video, rival thumbnails, and the check sheets.
 - `scripts/render.py` turns a thumbnail made in HTML into a 1280x720 PNG and a 168 px copy.
 - `scripts/cutout.py` cuts the person out of a video frame (Apple Vision on a Mac, rembg elsewhere).
 
@@ -36,7 +37,7 @@ Then open Claude Code in a folder with your video. Say: "Make thumbnail options 
 
 ## Needs
 
-Claude Code, Python 3.10 or newer with Pillow, Google Chrome (or Chromium or Edge), ffmpeg.
+Claude Code, Python 3.10 or newer with Pillow (`python3 -m pip install pillow`), Google Chrome (or Chromium or Edge), ffmpeg.
 
 The people and places in the samples are made with AI. Nobody real is shown.
 
